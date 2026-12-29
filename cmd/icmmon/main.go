@@ -13,8 +13,8 @@ import (
 	"github.com/charmbracelet/glamour/styles"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
-	"github.com/rh1gmus/project-ICMMon/internal/ui"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/ui"
 )
 
 func main() {

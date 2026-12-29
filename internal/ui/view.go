@@ -9,9 +9,9 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
-	"github.com/rh1gmus/project-ICMMon/internal/preview"
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/preview"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
 )
 
 // View draws the screen: title bar, tree pane, view pane, key bar, and any

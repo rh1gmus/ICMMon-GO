@@ -10,7 +10,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
 )
 
 var t0 = time.Date(2026, 12, 19, 9, 0, 0, 0, time.UTC)
