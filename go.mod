@@ -1,4 +1,4 @@
-module github.com/rh1gmus/project-ICMMon
+module github.com/rh1gmus/ICMMon-GO
 
 go 1.24.2
 

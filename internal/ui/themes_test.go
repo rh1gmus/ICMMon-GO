@@ -10,7 +10,7 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/muesli/termenv"
 
-	"github.com/rh1gmus/project-ICMMon/internal/preview"
+	"github.com/rh1gmus/ICMMon-GO/internal/preview"
 )
 
 // trueColor makes Lip Gloss emit colours in this test, as a real terminal

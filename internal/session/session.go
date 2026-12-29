@@ -9,7 +9,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/rh1gmus/project-ICMMon/internal/diff"
+	"github.com/rh1gmus/ICMMon-GO/internal/diff"
 )
 
 // File is what the session needs to know about one file on disk.

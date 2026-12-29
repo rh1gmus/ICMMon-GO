@@ -16,15 +16,15 @@ import (
 	"github.com/charmbracelet/glamour/ansi"
 	xansi "github.com/charmbracelet/x/ansi"
 
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
-	"github.com/rh1gmus/project-ICMMon/internal/preview"
-	"github.com/rh1gmus/project-ICMMon/internal/session"
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
-	"github.com/rh1gmus/project-ICMMon/internal/watch"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/preview"
+	"github.com/rh1gmus/ICMMon-GO/internal/session"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/watch"
 )
 
 // Version is shown in the title bar. Release builds set it with
-// -ldflags "-X github.com/rh1gmus/project-ICMMon/internal/ui.Version=v1.2.3".
+// -ldflags "-X github.com/rh1gmus/ICMMon-GO/internal/ui.Version=v1.2.3".
 var Version = "v0.3.0"
 
 // Options configure the interface.

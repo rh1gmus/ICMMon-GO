@@ -20,8 +20,8 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/muesli/termenv"
 
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
-	"github.com/rh1gmus/project-ICMMon/internal/ui"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/ui"
 )
 
 const research = `# Research notes

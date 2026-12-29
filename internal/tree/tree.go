@@ -11,7 +11,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
 )
 
 // Node is one file or folder.
