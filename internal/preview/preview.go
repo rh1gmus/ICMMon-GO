@@ -15,7 +15,7 @@ import (
 	"github.com/charmbracelet/glamour"
 	"github.com/charmbracelet/glamour/ansi"
 
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
 )
 
 // DefaultMaxBytes is how much of a file is read for the preview.

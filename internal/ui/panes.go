@@ -9,11 +9,11 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rh1gmus/project-ICMMon/internal/diff"
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
-	"github.com/rh1gmus/project-ICMMon/internal/preview"
-	"github.com/rh1gmus/project-ICMMon/internal/session"
-	"github.com/rh1gmus/project-ICMMon/internal/tree"
+	"github.com/rh1gmus/ICMMon-GO/internal/diff"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/preview"
+	"github.com/rh1gmus/ICMMon-GO/internal/session"
+	"github.com/rh1gmus/ICMMon-GO/internal/tree"
 )
 
 // diffContext is how many unchanged lines show around each change.

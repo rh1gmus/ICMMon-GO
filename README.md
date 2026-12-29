@@ -35,7 +35,7 @@ It works on any folder. In one that isn't an ICM workspace, it is a fast live tr
 ## Quick start
 
 ```bash
-go install github.com/rh1gmus/project-ICMMon/cmd/icmmon@latest
+go install github.com/rh1gmus/ICMMon-GO/cmd/icmmon@latest
 cd path/to/your/workspace
 icmmon --follow
 ```
@@ -90,7 +90,7 @@ The snapshot keeps the text of files up to 2 MiB each and 64 MiB in all; larger 
 **With Go 1.24 or later:**
 
 ```bash
-go install github.com/rh1gmus/project-ICMMon/cmd/icmmon@latest
+go install github.com/rh1gmus/ICMMon-GO/cmd/icmmon@latest
 ```
 
 This puts `icmmon` in `$(go env GOPATH)/bin` (usually `~/go/bin`). Make sure that folder is on your `PATH`.
