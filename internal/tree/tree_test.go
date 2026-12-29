@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rh1gmus/project-ICMMon/internal/icm"
+	"github.com/rh1gmus/ICMMon-GO/internal/icm"
 )
 
 var base = time.Date(2026, 12, 1, 12, 0, 0, 0, time.UTC)

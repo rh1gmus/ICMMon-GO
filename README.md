@@ -8,7 +8,7 @@ A live terminal monitor for [ICM](#what-icm-is) workspaces: a folder tree on the
 
 **Inspired by and built for [Interpretable Context Methodology (ICM)](https://github.com/RinDig/Interpretable-Context-Methodology) by Van Clief and McDermott, and its [icm-architect](https://github.com/RinDig/icm-architect) skill.**
 
-[![CI](https://github.com/rh1gmus/project-ICMMon/actions/workflows/ci.yml/badge.svg)](https://github.com/rh1gmus/project-ICMMon/actions/workflows/ci.yml)
+[![CI](https://github.com/rh1gmus/ICMMon-GO/actions/workflows/ci.yml/badge.svg)](https://github.com/rh1gmus/ICMMon-GO/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Go 1.24+](https://img.shields.io/badge/go-1.24%2B-00ADD8?logo=go&logoColor=white)
 ![Linux | macOS | Windows](https://img.shields.io/badge/platform-linux%20%7C%20macos%20%7C%20windows-informational)
@@ -35,7 +35,7 @@ It works on any folder. In one that isn't an ICM workspace, it is a fast live tr
 ## Quick start
 
 ```bash
-go install github.com/rh1gmus/project-ICMMon/cmd/icmmon@latest
+go install github.com/rh1gmus/ICMMon-GO/cmd/icmmon@latest
 cd path/to/your/workspace
 icmmon --follow
 ```
@@ -45,8 +45,8 @@ Then start your agent in another terminal and watch. Press `d` to see diffs, `e`
 Want to try it first? Clone the repository and run it on the bundled sample:
 
 ```bash
-git clone https://github.com/rh1gmus/project-ICMMon.git
-cd project-ICMMon
+git clone https://github.com/rh1gmus/ICMMon-GO.git
+cd ICMMon-GO
 go run -buildvcs=false ./cmd/icmmon examples/sample-workspace
 ```
 
@@ -90,7 +90,7 @@ The snapshot keeps the text of files up to 2 MiB each and 64 MiB in all; larger 
 **With Go 1.24 or later:**
 
 ```bash
-go install github.com/rh1gmus/project-ICMMon/cmd/icmmon@latest
+go install github.com/rh1gmus/ICMMon-GO/cmd/icmmon@latest
 ```
 
 This puts `icmmon` in `$(go env GOPATH)/bin` (usually `~/go/bin`). Make sure that folder is on your `PATH`.
@@ -98,15 +98,15 @@ This puts `icmmon` in `$(go env GOPATH)/bin` (usually `~/go/bin`). Make sure tha
 **From a clone:**
 
 ```bash
-git clone https://github.com/rh1gmus/project-ICMMon.git
-cd project-ICMMon
+git clone https://github.com/rh1gmus/ICMMon-GO.git
+cd ICMMon-GO
 go build -buildvcs=false -o icmmon ./cmd/icmmon
 ```
 
 > [!NOTE]
 > `-buildvcs=false` stops Go from asking git about the clone while it builds. Without it, building as a different user than the one who owns the clone (for example, as root in your home folder's clone) fails with `error obtaining VCS status: exit status 128`, because git refuses folders owned by someone else. If you'd rather keep the git details in the binary, mark the folder as trusted: `git config --global --add safe.directory "$(pwd)"`.
 
-**Without Go:** every CI run builds a binary for Linux, macOS and Windows. Open the latest successful run under [Actions](https://github.com/rh1gmus/project-ICMMon/actions/workflows/ci.yml) and download `icmmon-<OS>-<arch>` from its artifacts (GitHub asks you to sign in to download artifacts). Artifacts are kept for 30 days.
+**Without Go:** every CI run builds a binary for Linux, macOS and Windows. Open the latest successful run under [Actions](https://github.com/rh1gmus/ICMMon-GO/actions/workflows/ci.yml) and download `icmmon-<OS>-<arch>` from its artifacts (GitHub asks you to sign in to download artifacts). Artifacts are kept for 30 days.
 
 ## Run
 
